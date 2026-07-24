@@ -285,3 +285,5 @@ Việc tiếp theo là Long mở bản offline trên iPhone và chơi thử th�
   bày riêng từng phỏm và đánh dấu rõ mọi lá đã ăn.
 - Phiên bản 15: lúc xem lại, mỗi phỏm xếp thành hàng riêng và các lá chỉ chồng
   mép 3–4px; khung máy tự cao lên để đọc rõ tối đa ba phỏm.
+- Phiên bản 16: nhận diện tình huống 10 lá chỉ cần đánh một lá là Ù; báo ANH SẮP
+  Ù và làm sáng đúng lá rác cần đánh trước khi kết ván.

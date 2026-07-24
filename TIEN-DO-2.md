@@ -8,7 +8,7 @@
 
 ## ⚠️ ĐỌC CHO LONG NGAY ĐẦU BUỔI TỚI
 
-> “Game **Phỏm/Tá lả phiên bản 15** đã hoàn thành đủ 10 chặng trong thư mục
+> “Game **Phỏm/Tá lả phiên bản 16** đã hoàn thành đủ 10 chặng trong thư mục
 > `PHOM GAME`. Luật nhà Nguyen Long đã được đưa vào game. Bản tự kiểm tra 10.000
 > lượt chia đạt; 2.000 ván máy tự chơi đều kết thúc, bảo toàn 52 lá và tổng tiền.
 > Bản 10 có nhạc nền zen rất nhẹ khi chơi. Cây chốt, ù và thắng ván có hiệu ứng
@@ -20,7 +20,8 @@
 > lại, chỉ bấm TÍNH ĐIỂM mới chuyển sang bảng tổng kết. Sau ba ván đã tính điểm,
 > Long được đổi người đang ngồi trên tay với một người khác trong bàn đúng một
 > lần. Cuối ván từng phỏm xếp thành một hàng riêng; các lá chỉ chồng mép nhẹ nên
-> đọc được đầy đủ số và chất, lá đã ăn vẫn có dấu riêng.”
+> đọc được đầy đủ số và chất, lá đã ăn vẫn có dấu riêng. Khi Long có 10 lá và chỉ
+> cần đánh một lá rác để Ù, game báo ANH SẮP Ù và làm sáng đúng lá phải đánh.”
 
 Sau đoạn tóm tắt trên:
 
@@ -39,7 +40,7 @@ Sau đoạn tóm tắt trên:
 - Thiết bị chính: iPhone; phải dễ chạm, không nhảy bố cục.
 - Workflow chính: `PHOM GAME/workflow-phom.md`.
 - Luật chính thức: `PHOM GAME/LUAT-PHOM.md`.
-- Phiên bản hiện tại: **Phỏm offline phiên bản 15**.
+- Phiên bản hiện tại: **Phỏm offline phiên bản 16**.
 - Trạng thái: **Đã hoàn thành đủ 10 chặng và đóng bản chơi thử**.
 - Kiểm thử: 10.000 lượt chia trong game và 2.000 ván tự động đều đạt.
 - Việc làm tiếp theo: **Long chơi thử `PHOM GAME/phom.html` trên máy và iPhone**.
@@ -280,3 +281,15 @@ Sau đoạn tóm tắt trên:
   mất hàng dưới.
 - Trên màn hình thấp, kích thước được giảm nhẹ nhưng vẫn giữ nguyên nguyên tắc
   chỉ chồng mép bài; dấu **ĂN** tiếp tục hiện rõ trên lá đã ăn.
+
+### 24/07/2026 — Phỏm phiên bản 16, báo lá đánh để Ù
+
+- Ảnh chơi thật cho thấy Long có ba phỏm K, 10 và 6 nhưng còn A♠ là một điểm rác
+  sau khi vừa ăn; luật yêu cầu đánh A♠ rồi mới chính thức Ù.
+- Game trước đó chỉ ghi “chọn lá rác rồi bấm Đánh”, đúng luật nhưng quá khó nhận
+  ra nên tạo cảm giác máy bỏ sót Ù.
+- Game giờ thử riêng từng lá hợp lệ có thể đánh. Nếu bỏ lá đó tạo thành tay 9 lá
+  hết rác, giữa bàn báo rõ **ANH SẮP Ù!**
+- Lá phải đánh có viền xanh phát sáng, nhãn **ĐÁNH → Ù** và được nêu đúng tên
+  trong hướng dẫn.
+- Game vẫn chờ Long tự chọn và đánh lá, không tự động bỏ bài thay người chơi.
